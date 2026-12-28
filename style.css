@@ -1,0 +1,182 @@
+/* No-nonsense mathematical monograph layout: pure paper, black ink, quiet typography. */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: #ffffff;
+  color: #141414;
+  font-family: "STIX Two Text", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.58;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+.page {
+  max-width: 660px;
+  margin: 3.8rem auto 4.5rem;
+  padding: 0 1.5rem;
+}
+
+.masthead {
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #141414;
+}
+
+.masthead h1 {
+  margin: 0;
+  font-size: 1.65rem;
+  font-weight: 500;
+  letter-spacing: 0.015em;
+  line-height: 1.2;
+}
+
+.plate {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+}
+
+.plate img {
+  display: block;
+  width: 100%;
+  height: auto;
+  margin: 0 auto;
+  mix-blend-mode: multiply;
+}
+
+.plate-lead {
+  margin: 2.3rem auto 2.5rem;
+  max-width: 520px;
+}
+
+.papers {
+  margin-top: 0.5rem;
+}
+
+.papers h2 {
+  margin: 0 0 1.35rem;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #555555;
+}
+
+.paper-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.paper {
+  margin-bottom: 1.65rem;
+}
+
+.paper:last-child {
+  margin-bottom: 0;
+}
+
+.paper-title {
+  font-size: 1.08rem;
+  font-weight: 500;
+  line-height: 1.42;
+}
+
+.paper-title a {
+  color: #141414;
+  text-decoration: none;
+}
+
+.paper-title a:hover,
+.paper-title a:focus-visible {
+  color: #16426b;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+  text-decoration-thickness: 1px;
+}
+
+.paper-meta {
+  margin-top: 0.22rem;
+  font-size: 0.9rem;
+  color: #5a5a5a;
+}
+
+.paper-meta .sep {
+  margin: 0 0.35rem;
+  color: #9a9a9a;
+}
+
+.paper-meta a {
+  color: #16426b;
+  text-decoration: none;
+}
+
+.paper-meta a:hover,
+.paper-meta a:focus-visible {
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+  text-decoration-thickness: 1px;
+}
+
+.rule {
+  border: 0;
+  border-top: 1px solid #d8d8d8;
+  margin: 2.8rem 0 2.4rem;
+}
+
+.plates-tail {
+  margin: 0 auto;
+}
+
+.plates-tail .plate {
+  max-width: 580px;
+  margin: 0 auto;
+}
+
+.plates-tail .plate-spaced {
+  margin-top: 2.6rem;
+  max-width: 540px;
+}
+
+.colophon {
+  margin-top: 3.2rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #d8d8d8;
+  font-size: 0.85rem;
+  color: #666666;
+}
+
+.colophon a {
+  color: #666666;
+  text-decoration: none;
+}
+
+.colophon a:hover {
+  color: #16426b;
+  text-decoration: underline;
+  text-underline-offset: 0.16em;
+}
+
+@media (max-width: 560px) {
+  html {
+    font-size: 16.5px;
+  }
+  .page {
+    margin: 2.2rem auto 3rem;
+    padding: 0 1.15rem;
+  }
+  .plate-lead {
+    margin: 1.7rem auto 1.9rem;
+  }
+}
